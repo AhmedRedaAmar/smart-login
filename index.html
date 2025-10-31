@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Sign Up Page -->
+    <div class="container" id="signupPage">
+      <h2>Smart login System</h2>
+      <div class="input-group">
+        <input type="text" id="signupName" placeholder="Enter your Name" />
+      </div>
+      <div class="input-group">
+        <input type="email" id="signupEmail" placeholder=" Enter your Email" />
+      </div>
+      <div class="input-group">
+        <input type="password" id="signupPassword" placeholder=" Password" />
+      </div>
+      <button class="btn btn btn-outline-info w-100 my-3" id="signupBtn">
+        Sign Up
+      </button>
+      <p>Don’t have an account?<a id="goToLogin">Sign In</a></p>
+    </div>
+
+    <!-- Login Page -->
+    <div class="container shadow-lg" id="loginPage">
+      <h2>Smart login System</h2>
+      <div class="input-group">
+        <input type="email" id="loginEmail" placeholder="Enter your Email" />
+      </div>
+      <div class="input-group">
+        <input type="password" id="loginPassword" placeholder=" Password" />
+      </div>
+      <button class="btn btn btn-outline-info w-100 my-3" id="loginBtn">
+        Login
+      </button>
+      <p>Don’t have an account?<a id="goToSignup">Sign Up</a></p>
+    </div>
+
+    <!-- Home Page -->
+    <div class="container" id="homePage">
+      <nav>
+        <div>Smart Login</div>
+        <button class=" btn btn-outline-warning " id="logoutBtn">Logout</button>
+      </nav>
+      <h3 class="welcome">Welcome, <span id="userName"></span>!</h3>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
